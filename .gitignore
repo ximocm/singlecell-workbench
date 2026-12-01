@@ -1,0 +1,30 @@
+# Build outputs
+target/
+build/
+dist/
+.m2/
+.idea/
+*.iml
+
+# App runtime state
+.singlecell-manager/logs/
+.singlecell-manager/done/
+
+# R artifacts
+*.RData
+*.rds
+Rplots.pdf
+.Rhistory
+.RData
+.Rproj.user/
+
+# Data (download separately, see data/README.md)
+data/**
+!data/README.md
+
+# Local-only docs
+*GITGUIDELINES.md
+
+# OS noise
+.DS_Store
+Thumbs.db

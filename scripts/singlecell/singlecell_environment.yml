@@ -1,0 +1,53 @@
+# Conda environment for the singlecell-pipeline R scripts (R 4.5).
+# Versions are pinned to a mutually compatible set (conda-forge + bioconda),
+# in sync with requirements.txt at the repo root.
+# Create:
+#   conda env create -f scripts/singlecell/singlecell_environment.yml
+#
+# Then install the R packages that are not conda packages:
+#   conda run -n singlecell-pipeline Rscript -e 'remotes::install_github(c("jinworks/CellChat", "dynverse/dyno"))'
+name: singlecell-pipeline
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.5.3
+  - r-remotes=2.5.0
+  - r-devtools=2.5.2
+  - r-tidyverse=2.0.0
+  - r-dplyr=1.2.1
+  - r-ggplot2=4.0.4
+  - r-matrix=1.7_6
+  - r-plyr=1.8.9
+  - r-tibble=3.3.1
+  - r-haven=2.5.5
+  - r-svglite=2.2.2
+  - r-igraph=2.3.4
+  - r-future=1.82.0
+  - r-patchwork=1.3.2
+  - r-circlize=0.4.18
+  - r-nmf=0.21.0
+  - r-rspectra=0.16_2
+  - r-uwot=0.2.5
+  - r-rtsne=0.17
+  - r-rcpp=1.1.2
+  - r-rcppparallel=6.2.1
+  - bioconductor-singlecellexperiment=1.32.0
+  - bioconductor-summarizedexperiment=1.40.0
+  - bioconductor-scran=1.38.1
+  - bioconductor-scater=1.38.1
+  - bioconductor-scuttle=1.20.0
+  - bioconductor-scdblfinder=1.24.10
+  - bioconductor-bluster=1.20.0
+  - bioconductor-singler=2.12.0
+  - bioconductor-celldex=1.20.0
+  - bioconductor-edger=4.8.2
+  - bioconductor-mast=1.36.0
+  - bioconductor-deseq2=1.50.2
+  - bioconductor-clusterprofiler=4.18.4
+  - bioconductor-enrichplot=1.30.5
+  - bioconductor-org.hs.eg.db=3.22.0
+  - bioconductor-enhancedvolcano=1.28.2
+  - bioconductor-pcatools=2.22.4
+  - bioconductor-complexheatmap=2.26.1
+  - bioconductor-biocparallel=1.44.0
